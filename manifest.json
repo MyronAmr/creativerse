@@ -1,0 +1,28 @@
+{
+  "background_color": "#f8f3fc",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Creativerse Store",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Creativerse",
+  "start_url": "/",
+  "theme_color": "#9333ea",
+  "icons": [
+    {
+      "src": "https://www.creativerse.shop/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "AmrAbgaberSite",
+  "description": "Discover and purchase high-quality digital products, from software to creative assets.",
+  "iarc_rating_id": ""
+}

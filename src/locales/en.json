@@ -1,0 +1,559 @@
+
+{
+  "header": {
+    "home": "Home",
+    "products": "Products",
+    "orderHistory": "Order History",
+    "contact": "Contact",
+    "adminPanel": "Admin Panel",
+    "login": "Login",
+    "signUp": "Sign Up"
+  },
+  "footer": {
+    "copyright": "© {year} Creativerse Store. All Rights Reserved."
+  },
+  "home": {
+    "hero": {
+      "brand": "Creativerse",
+      "store": "Store",
+      "title": "Your Digital Goods Marketplace",
+      "subtitle": "Discover and purchase high-quality digital products, from software and courses to creative assets and templates.",
+      "explore": "Explore Products"
+    },
+    "featured": {
+      "title": "Featured Products",
+      "viewAll": "View all products"
+    }
+  },
+  "productCard": {
+    "addToCart": "Add to Cart",
+    "view": "View"
+  },
+  "productsPage": {
+    "title": "All Products",
+    "subtitle": "Find the perfect digital goods for your next project.",
+    "searchPlaceholder": "Search products...",
+    "filters": {
+      "search": "Search",
+      "category": "Category",
+      "accountType": "Account Type",
+      "all": "All",
+      "private": "Private",
+      "shared": "Shared"
+    },
+    "noProducts": {
+      "title": "No Products Found",
+      "subtitle": "Try adjusting your filters."
+    }
+  },
+  "cart": {
+    "title": "Your Cart",
+    "checkoutButton": "Proceed to Checkout",
+    "loginToast": {
+      "title": "Please Log In",
+      "description": "You need to be logged in to proceed to checkout."
+    },
+    "empty": {
+      "title": "Your Cart is Empty",
+      "subtitle": "Looks like you haven't added anything to your cart yet.",
+      "button": "Start Shopping"
+    },
+    "summary": {
+      "title": "Order Summary",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "total": "Total",
+      "couponPlaceholder": "Coupon Code",
+      "applyButton": "Apply",
+      "couponApplied": "applied!"
+    }
+  },
+  "checkout": {
+    "title": "Checkout",
+    "processing": "Processing...",
+    "placingOrder": "Placing Order...",
+    "tabs": {
+      "creditCard": "Credit Card",
+      "paypal": "PayPal",
+      "digitalWallet": "Digital Wallet",
+      "instapay": "Instapay"
+    },
+    "creditCard": {
+      "title": "Pay with Credit Card (Simulated)",
+      "payButton": "Pay with Card"
+    },
+    "paypal": {
+      "title": "Pay with PayPal",
+      "description": "Click the button below to complete your payment with PayPal.",
+      "payButton": "Pay with PayPal"
+    },
+    "digitalWallet": {
+      "title": "Pay with Vodafone Cash"
+    },
+    "instapay": {
+      "title": "Pay with Instapay"
+    },
+    "manualPayment": {
+      "instruction": "Send payment to",
+      "instruction2": "and enter the Transaction ID below.",
+      "transactionIdLabel": "Transaction ID",
+      "screenshotLabel": "Payment Screenshot",
+      "screenshotPreviewAlt": "Payment Screenshot Preview",
+      "uploadButton": "Upload Screenshot",
+      "confirmButton": "Confirm Payment"
+    },
+    "summary": {
+      "title": "Order Summary",
+      "discount": "Discount",
+      "fee": "Vodafone Cash Fee",
+      "total": "Total"
+    },
+    "toast": {
+      "success": {
+        "title": "Order Placed!",
+        "description": "Your order has been successfully placed."
+      },
+      "error": {
+        "description": "Failed to place order."
+      }
+    },
+    "success": {
+      "title": "Order Placed Successfully!",
+      "subtitle": "Thank you for your purchase. Your order is being processed.",
+      "orderIdText": "Your Order ID is",
+      "trackMessage": "You can track the status of your order in your order history.",
+      "historyButton": "View Order History",
+      "continueButton": "Continue Shopping"
+    }
+  },
+  "contact": {
+    "title": "Need a hand? 🖐️",
+    "subtitle": "We're here to help! Pick your favorite way to reach out.",
+    "whatsapp": {
+      "title": "Ping us on WhatsApp 📱"
+    },
+    "email": {
+      "title": "Old-school? Email us ✉️"
+    },
+    "chat": {
+      "title": "Need help now? Chat with us 💬",
+      "subtitle": "Get instant answers"
+    }
+  },
+  "liveChat": {
+    "open": "Open Live Chat"
+  },
+  "chatWidget": {
+    "open": "Open AI Chat",
+    "title": "AI Assistant",
+    "placeholder": "Ask about our products...",
+    "send": "Send",
+    "error": "Sorry, I'm having trouble connecting. Please try again later."
+  },
+  "userNav": {
+    "settings": "Settings",
+    "logout": "Log out"
+  },
+  "dashboard": {
+    "settings": {
+      "title": "Settings",
+      "profile": {
+        "title": "Profile",
+        "description": "Update your personal information.",
+        "uploadButton": "Upload New Avatar",
+        "uploadSuccessTitle": "Avatar Updated",
+        "uploadSuccessDescription": "Your new avatar has been saved.",
+        "uploadErrorTitle": "Upload Failed",
+        "uploadErrorDescription": "Could not upload your avatar.",
+        "nameLabel": "Name",
+        "emailLabel": "Email",
+        "updateButton": "Update Profile",
+        "toast": {
+          "updateSuccessTitle": "Profile Updated",
+          "updateSuccessDescription": "Your name has been updated successfully."
+        }
+      },
+      "password": {
+        "title": "Change Password",
+        "description": "Set a new password for your account.",
+        "currentLabel": "Current Password",
+        "newLabel": "New Password",
+        "confirmLabel": "Confirm New Password",
+        "updateButton": "Change Password",
+        "toast": {
+          "updateSuccessTitle": "Password Changed",
+          "updateSuccessDescription": "Your password has been successfully updated."
+        }
+      }
+    }
+  },
+  "orderHistory": {
+    "title": "Purchase Orders",
+    "subtitle": "View and manage all your past and current orders.",
+    "searchPlaceholder": "Search order no.",
+    "dateRangePlaceholder": "From - To",
+    "tabs": {
+      "all": "All",
+      "pendingpayment": "Pending",
+      "paid": "Paid",
+      "preparing": "Preparing",
+      "delivered": "Delivered",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "refunded": "Refunded"
+    },
+    "table": {
+      "order": "Order",
+      "status": "Status",
+      "date": "Date",
+      "total": "Total",
+      "actions": "Actions"
+    },
+    "noOrders": {
+      "title": "No Orders Found",
+      "subtitle": "Try adjusting your filters or placing a new order.",
+      "button": "Start Shopping"
+    }
+  },
+  "orderDetails": {
+    "backButton": "Back to Order History",
+    "title": "Order",
+    "placedOn": "Placed on",
+    "itemsTitle": "Order Items",
+    "price": "Price",
+    "contentLabel": "Your content:",
+    "downloadButton": "Download",
+    "notAvailable": "Not Available",
+    "availableOnCompletion": "Available on Completion",
+    "historyTitle": "Order History",
+    "summaryTitle": "Payment Summary",
+    "paymentMethod": "Payment Method",
+    "total": "Total"
+  },
+  "auth": {
+    "invalidCredentials": "Invalid credentials. Please try again.",
+    "unexpectedError": "An unexpected error occurred.",
+    "login": {
+      "title": "Sign In",
+      "prompt": "Already have an account? Sign In"
+    },
+    "signup": {
+      "title": "Create Account",
+      "prompt": "Don't have an account? Sign Up"
+    },
+    "forgotPassword": {
+      "title": "Reset Password",
+      "link": "Forgot password?",
+      "description": "Enter your email to receive a password reset link.",
+      "submitButton": "Send Reset Link",
+      "backPrompt": "Remembered your password?",
+      "toastTitle": "Check your email",
+      "toastDescription": "If an account exists for {email}, a password reset link has been sent."
+    },
+    "backToLogin": "Back to Login",
+    "nameLabel": "Name",
+    "namePlaceholder": "Enter your Name",
+    "emailPlaceholder": "Enter your Email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your Password",
+    "passwordNotice": "Password is not required for this demo.",
+    "orWith": "Or With"
+  },
+  "admin": {
+    "noAccess": "You do not have permission to view this page.",
+    "common": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving...",
+      "create": "Create",
+      "creating": "Creating...",
+      "loading": "Loading...",
+      "error": "Error",
+      "success": "Success",
+      "somethingWentWrong": "Something went wrong."
+    },
+    "sidebar": {
+      "dashboard": "Dashboard",
+      "products": "Products",
+      "orders": "Orders",
+      "coupons": "Coupons",
+      "users": "Users",
+      "chat": "Chat",
+      "settings": "Settings",
+      "ownerPanel": "Owner Panel",
+      "analytics": "Analytics"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "stats": {
+        "totalProducts": "Total Products",
+        "totalOrders": "Total Orders",
+        "totalCustomers": "Total Customers",
+        "totalCoupons": "Total Coupons"
+      },
+      "recentOrders": {
+        "title": "Recent Orders",
+        "viewAll": "View All",
+        "customer": "Customer",
+        "status": "Status",
+        "total": "Total",
+        "date": "Date"
+      }
+    },
+    "products": {
+      "title": "Products",
+      "addProductButton": "Add Product",
+      "deleteConfirm": "Are you sure you want to delete this product?",
+      "toast": {
+        "deleteSuccessTitle": "Product Deleted",
+        "deleteErrorDescription": "Could not delete product."
+      },
+      "allProducts": {
+        "title": "All Products",
+        "description": "Manage your store's products here."
+      },
+      "table": {
+        "image": "Image",
+        "name": "Name",
+        "category": "Category",
+        "buyPrice": "Buy Price",
+        "price": "Sell Price",
+        "profit": "Profit",
+        "stock": "Stock",
+        "actions": "Actions",
+        "outOfStock": "Out of Stock",
+        "openMenu": "Open menu"
+      },
+      "form": {
+        "editTitle": "Edit Product",
+        "addTitle": "Add New Product",
+        "description": "Fill in the details for the product below. Click save when you're done.",
+        "nameLabel": "Name",
+        "descriptionLabel": "Description",
+        "buyPriceLabel": "Buy Price (Owner)",
+        "priceLabel": "Price",
+        "salePriceLabel": "Sale Price (Optional)",
+        "stockLabel": "Stock",
+        "categoryLabel": "Category",
+        "accountType": {
+          "label": "Account Type (if applicable)",
+          "none": "Not an Account",
+          "private": "Private",
+          "shared": "Shared"
+        },
+        "imageLabel": "Product Image",
+        "uploadImageButton": "Upload Image",
+        "uploadImageDescription": "Click to upload an image from your device.",
+        "aiHintLabel": "AI Image Hint",
+        "generateHintButton": "Generate Hint",
+        "aiHintDescription": "An optional hint for AI image generation services.",
+        "saveButton": "Save Product",
+        "toast": {
+          "updateSuccess": "Product updated successfully.",
+          "createSuccess": "Product created successfully.",
+          "aiHintInfoRequiredTitle": "Info required",
+          "aiHintInfoRequiredDescription": "Please fill in Name, Description, and Category to generate a hint.",
+          "aiHintSuccessTitle": "AI Hint Generated!",
+          "aiHintSuccessDescription": "The AI hint has been added to the form.",
+          "aiHintErrorDescription": "Failed to generate AI hint."
+        }
+      }
+    },
+    "orders": {
+      "title": "Orders",
+      "cardTitle": "All Orders",
+      "cardDescription": "View and manage all customer orders.",
+      "table": {
+        "orderId": "Order ID",
+        "customer": "Customer",
+        "status": "Status",
+        "items": "Items",
+        "date": "Date",
+        "total": "Total",
+        "actions": "Actions",
+        "noOrders": "No orders found."
+      }
+    },
+    "coupons": {
+      "title": "Manage Coupons",
+      "deleteConfirm": "Are you sure you want to delete this coupon?",
+      "ai": {
+        "title": "Generate with AI",
+        "description": "Create a new coupon based on an occasion.",
+        "occasionLabel": "Occasion",
+        "occasionPlaceholder": "e.g., Black Friday",
+        "generateButton": "Generate Coupon"
+      },
+      "existing": {
+        "title": "Existing Coupons",
+        "description": "List of all active promotional coupons.",
+        "createButton": "Create Coupon"
+      },
+      "manualForm": {
+        "title": "Create Manual Coupon",
+        "description": "Fill in the details to create a new coupon.",
+        "codeLabel": "Coupon Code",
+        "codePlaceholder": "e.g. SAVE15",
+        "discountLabel": "Discount (%)",
+        "usageLimitLabel": "Usage Limit",
+        "descriptionLabel": "Description",
+        "descriptionPlaceholder": "e.g. 15% off all ebooks",
+        "createButton": "Create Coupon"
+      },
+      "table": {
+        "code": "Code",
+        "discount": "Discount",
+        "usage": "Usage",
+        "description": "Description",
+        "actions": "Actions",
+        "loading": "Loading coupons...",
+        "noneFound": "No coupons found."
+      },
+      "toast": {
+        "aiSuccessTitle": "AI Coupon Generated!",
+        "aiSuccessCode": "Code:",
+        "aiErrorTitle": "Error",
+        "aiErrorDescription": "Failed to generate coupon.",
+        "manualSuccessTitle": "Coupon Created!",
+        "manualSuccessCode": "Code:",
+        "manualErrorTitle": "Error",
+        "manualErrorDescription": "Failed to create coupon.",
+        "deleteSuccessTitle": "Coupon Deleted"
+      }
+    },
+    "users": {
+      "title": "Users",
+      "allUsers": {
+        "title": "All Users"
+      },
+      "table": {
+        "user": "User",
+        "role": "Role",
+        "userId": "User ID"
+      }
+    },
+    "owner": {
+      "title": "Owner Panel",
+      "accessDenied": {
+        "title": "Access Denied",
+        "description": "Only the owner can access this page."
+      },
+      "manageRoles": {
+        "title": "Manage User Roles & Permissions",
+        "description": "Promote or demote users and manage special permissions."
+      },
+      "storage": {
+        "title": "Storage Management",
+        "description": "Manage your application's stored files.",
+        "itemTitle": "Payment Screenshots",
+        "itemDescription": "{count} files stored.",
+        "loading": "Loading...",
+        "clearButton": "Clear Bucket",
+        "dialogTitle": "Are you absolutely sure?",
+        "dialogDescription": "This action cannot be undone. This will permanently delete all {count} files from the payment screenshots bucket.",
+        "dialogCancel": "Cancel",
+        "dialogConfirm": "Continue",
+        "toast": {
+          "fetchError": "Failed to fetch screenshot data.",
+          "deleteError": "Failed to delete screenshots.",
+          "deleteSuccessTitle": "Success",
+          "deleteSuccessDescription": "Successfully deleted {count} screenshots.",
+          "emptyTitle": "Nothing to delete",
+          "emptyDescription": "The screenshot bucket is already empty."
+        }
+      },
+      "auditLog": {
+        "title": "Admin Activity Log",
+        "description": "Monitor actions taken by administrators in the dashboard.",
+        "table": {
+            "user": "User",
+            "action": "Action",
+            "details": "Details",
+            "time": "Time",
+            "noLogs": "No logs to display."
+        },
+        "toast": {
+            "fetchError": "Failed to fetch audit logs."
+        }
+      },
+      "table": {
+        "user": "User",
+        "currentRole": "Current Role",
+        "setAsAdmin": "Set as Admin",
+        "viewAnalytics": "View Analytics",
+        "loading": "Loading users..."
+      },
+      "toast": {
+        "forbiddenTitle": "Action Forbidden",
+        "changeOwnerError": "Cannot change the role of an owner.",
+        "changeSelfError": "You cannot change your own role.",
+        "roleUpdateSuccessTitle": "Role Updated",
+        "roleUpdateErrorTitle": "Error",
+        "roleUpdateErrorDescription": "Failed to update user role.",
+        "analyticsUpdateSuccessTitle": "Access Updated",
+        "analyticsUpdateErrorDescription": "Failed to update analytics access."
+      }
+    },
+    "settings": {
+      "title": "Site Settings",
+      "homepage": {
+        "title": "Homepage Settings",
+        "description": "Manage the content displayed on your store's homepage.",
+        "featuredProductsLabel": "Featured Products",
+        "selectProductsPlaceholder": "Select products to feature",
+        "productsSelected": "{count} product(s) selected",
+        "searchProductsPlaceholder": "Search products...",
+        "noProductsFound": "No products found.",
+        "productCountLabel": "Number of Products to Show",
+        "saveButton": "Save Settings"
+      },
+      "toast": {
+        "saveSuccessTitle": "Settings Saved!",
+        "saveSuccessDescription": "Your homepage settings have been updated.",
+        "saveErrorDescription": "Failed to save settings."
+      }
+    },
+    "chat": {
+      "title": "AI Assistant Chat Logic",
+      "cardTitle": "AI Chat Flow",
+      "cardDescription": "This is the logic behind the customer-facing AI chat assistant. It uses Genkit to understand and respond to user queries.",
+      "intro": "The AI assistant is defined in `src/ai/flows/chat-flow.ts`.",
+      "config": {
+        "title": "It is currently configured to:",
+        "item1": "Answer general questions about the store.",
+        "item2": "Use a tool (`searchProducts`) to look up product information from the catalog.",
+        "item3": "Maintain a conversation history to provide contextual responses."
+      },
+      "footer": "To modify the AI's behavior, system prompt, or tools, you can edit the `chat-flow.ts` file."
+    },
+    "analytics": {
+      "title": "Sales Analytics",
+      "description": "Analyze your store's performance over time.",
+      "revenueCard": {
+        "title": "Total Revenue",
+        "change_one": "{change} vs last month",
+        "change_other": "{change}% vs last month"
+      },
+      "profitCard": {
+        "title": "Total Profit",
+        "change_one": "{change} vs last month",
+        "change_other": "{change}% vs last month"
+      },
+      "salesCard": {
+        "title": "Total Sales",
+        "change_one": "{change} vs last month",
+        "change_other": "{change}% vs last month"
+      },
+      "revenueChart": {
+        "title": "Revenue - Last 12 Months",
+        "description": "Your total revenue over the past year."
+      },
+      "salesChart": {
+        "title": "Sales by Category",
+        "description": "A breakdown of sales per product category this month."
+      }
+    }
+  }
+}

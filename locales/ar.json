@@ -1,0 +1,559 @@
+
+{
+  "header": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "orderHistory": "سجل الطلبات",
+    "contact": "تواصل معنا",
+    "adminPanel": "لوحة التحكم",
+    "login": "تسجيل الدخول",
+    "signUp": "إنشاء حساب"
+  },
+  "footer": {
+    "copyright": "© {year} متجر كريتيفرس. جميع الحقوق محفوظة."
+  },
+  "home": {
+    "hero": {
+      "brand": "كريتيفرس",
+      "store": "ستور",
+      "title": "سوقك للمنتجات الرقمية",
+      "subtitle": "اكتشف واشترِ منتجات رقمية عالية الجودة، من البرامج والدورات إلى الأصول الإبداعية والقوالب.",
+      "explore": "اكتشف المنتجات"
+    },
+    "featured": {
+      "title": "منتجات مميزة",
+      "viewAll": "عرض كل المنتجات"
+    }
+  },
+  "productCard": {
+    "addToCart": "أضف إلى السلة",
+    "view": "عرض"
+  },
+  "productsPage": {
+    "title": "كل المنتجات",
+    "subtitle": "ابحث عن السلع الرقمية المثالية لمشروعك القادم.",
+    "searchPlaceholder": "ابحث عن منتجات...",
+    "filters": {
+      "search": "بحث",
+      "category": "الفئة",
+      "accountType": "نوع الحساب",
+      "all": "الكل",
+      "private": "خاص",
+      "shared": "مشترك"
+    },
+    "noProducts": {
+      "title": "لم يتم العثور على منتجات",
+      "subtitle": "حاول تعديل فلاتر البحث."
+    }
+  },
+  "cart": {
+    "title": "عربة التسوق الخاصة بك",
+    "checkoutButton": "المتابعة لإتمام الشراء",
+    "loginToast": {
+      "title": "الرجاء تسجيل الدخول",
+      "description": "يجب عليك تسجيل الدخول للمتابعة إلى إتمام الشراء."
+    },
+    "empty": {
+      "title": "عربة التسوق الخاصة بك فارغة",
+      "subtitle": "يبدو أنك لم تضف أي شيء إلى عربة التسوق الخاصة بك بعد.",
+      "button": "ابدأ التسوق"
+    },
+    "summary": {
+      "title": "ملخص الطلب",
+      "subtotal": "المجموع الفرعي",
+      "discount": "الخصم",
+      "total": "المجموع",
+      "couponPlaceholder": "كود الكوبون",
+      "applyButton": "تطبيق",
+      "couponApplied": "تم تطبيق الكوبون!"
+    }
+  },
+  "checkout": {
+    "title": "إتمام الشراء",
+    "processing": "جاري المعالجة...",
+    "placingOrder": "جاري إرسال الطلب...",
+    "tabs": {
+      "creditCard": "بطاقة الائتمان",
+      "paypal": "باي بال",
+      "digitalWallet": "محفظة رقمية",
+      "instapay": "انستاباي"
+    },
+    "creditCard": {
+      "title": "الدفع ببطاقة الائتمان (محاكاة)",
+      "payButton": "الدفع بالبطاقة"
+    },
+    "paypal": {
+      "title": "الدفع عبر باي بال",
+      "description": "انقر على الزر أدناه لإكمال عملية الدفع باستخدام باي بال.",
+      "payButton": "الدفع عبر باي بال"
+    },
+    "digitalWallet": {
+      "title": "الدفع عبر فودافون كاش"
+    },
+    "instapay": {
+      "title": "الدفع عبر انستاباي"
+    },
+    "manualPayment": {
+      "instruction": "أرسل الدفعة إلى",
+      "instruction2": "وأدخل معرف المعاملة أدناه.",
+      "transactionIdLabel": "معرف المعاملة",
+      "screenshotLabel": "لقطة شاشة الدفع",
+      "screenshotPreviewAlt": "معاينة لقطة شاشة الدفع",
+      "uploadButton": "تحميل لقطة الشاشة",
+      "confirmButton": "تأكيد الدفع"
+    },
+    "summary": {
+      "title": "ملخص الطلب",
+      "discount": "الخصم",
+      "fee": "رسوم فودافون كاش",
+      "total": "الإجمالي"
+    },
+    "toast": {
+      "success": {
+        "title": "تم تقديم الطلب!",
+        "description": "تم تقديم طلبك بنجاح."
+      },
+      "error": {
+        "description": "فشل في تقديم الطلب."
+      }
+    },
+    "success": {
+      "title": "تم تقديم الطلب بنجاح!",
+      "subtitle": "شكرا لشرائك. طلبك قيد المعالجة.",
+      "orderIdText": "رقم طلبك هو",
+      "trackMessage": "يمكنك تتبع حالة طلبك في سجل طلباتك.",
+      "historyButton": "عرض سجل الطلبات",
+      "continueButton": "متابعة التسوق"
+    }
+  },
+  "contact": {
+    "title": "تحتاج مساعدة؟ 🖐️",
+    "subtitle": "نحن هنا للمساعدة! اختر طريقتك المفضلة للتواصل.",
+    "whatsapp": {
+      "title": "راسلنا على واتساب 📱"
+    },
+    "email": {
+      "title": "تفضل الطريقة التقليدية؟ راسلنا عبر البريد الإلكتروني ✉️"
+    },
+    "chat": {
+      "title": "تحتاج مساعدة الآن؟ تحدث معنا 💬",
+      "subtitle": "احصل على إجابات فورية"
+    }
+  },
+  "liveChat": {
+    "open": "افتح المحادثة المباشرة"
+  },
+  "chatWidget": {
+    "open": "افتح دردشة الذكاء الاصطناعي",
+    "title": "مساعد الذكاء الاصطناعي",
+    "placeholder": "اسأل عن منتجاتنا...",
+    "send": "إرسال",
+    "error": "عذراً، أواجه مشكلة في الاتصال. يرجى المحاولة مرة أخرى لاحقاً."
+  },
+  "userNav": {
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "dashboard": {
+    "settings": {
+      "title": "الإعدادات",
+      "profile": {
+        "title": "الملف الشخصي",
+        "description": "تحديث معلوماتك الشخصية.",
+        "uploadButton": "تحميل صورة رمزية جديدة",
+        "uploadSuccessTitle": "تم تحديث الصورة الرمزية",
+        "uploadSuccessDescription": "تم حفظ صورتك الرمزية الجديدة.",
+        "uploadErrorTitle": "فشل الرفع",
+        "uploadErrorDescription": "لا يمكن رفع صورتك الرمزية.",
+        "nameLabel": "الاسم",
+        "emailLabel": "البريد الإلكتروني",
+        "updateButton": "تحديث الملف الشخصي",
+        "toast": {
+          "updateSuccessTitle": "تم تحديث الملف الشخصي",
+          "updateSuccessDescription": "تم تحديث اسمك بنجاح."
+        }
+      },
+      "password": {
+        "title": "تغيير كلمة المرور",
+        "description": "تعيين كلمة مرور جديدة لحسابك.",
+        "currentLabel": "كلمة المرور الحالية",
+        "newLabel": "كلمة المرور الجديدة",
+        "confirmLabel": "تأكيد كلمة المرور الجديدة",
+        "updateButton": "تغيير كلمة المرور",
+        "toast": {
+          "updateSuccessTitle": "تم تغيير كلمة المرور",
+          "updateSuccessDescription": "تم تحديث كلمة المرور بنجاح."
+        }
+      }
+    }
+  },
+  "orderHistory": {
+    "title": "طلبات الشراء",
+    "subtitle": "عرض وإدارة جميع طلباتك السابقة والحالية.",
+    "searchPlaceholder": "ابحث عن رقم الطلب.",
+    "dateRangePlaceholder": "من - إلى",
+    "tabs": {
+      "all": "الكل",
+      "pendingpayment": "قيد الدفع",
+      "paid": "مدفوع",
+      "preparing": "قيد التجهيز",
+      "delivered": "تم التوصيل",
+      "completed": "مكتمل",
+      "cancelled": "ملغى",
+      "refunded": "تم الاسترداد"
+    },
+    "table": {
+      "order": "الطلب",
+      "status": "الحالة",
+      "date": "التاريخ",
+      "total": "الإجمالي",
+      "actions": "الإجراءات"
+    },
+    "noOrders": {
+      "title": "لم يتم العثور على طلبات",
+      "subtitle": "حاول تعديل فلاتر البحث أو قم بطلب جديد.",
+      "button": "ابدأ التسوق"
+    }
+  },
+  "orderDetails": {
+    "backButton": "العودة إلى سجل الطلبات",
+    "title": "طلب",
+    "placedOn": "تم الطلب في",
+    "itemsTitle": "عناصر الطلب",
+    "price": "السعر",
+    "contentLabel": "المحتوى الخاص بك:",
+    "downloadButton": "تحميل",
+    "notAvailable": "غير متاح",
+    "availableOnCompletion": "متاح عند اكتمال الطلب",
+    "historyTitle": "سجل الطلب",
+    "summaryTitle": "ملخص الدفع",
+    "paymentMethod": "طريقة الدفع",
+    "total": "الإجمالي"
+  },
+  "auth": {
+    "invalidCredentials": "بيانات الاعتماد غير صالحة. يرجى المحاولة مرة أخرى.",
+    "unexpectedError": "حدث خطأ غير متوقع.",
+    "login": {
+      "title": "تسجيل الدخول",
+      "prompt": "لديك حساب بالفعل؟ تسجيل الدخول"
+    },
+    "signup": {
+      "title": "إنشاء حساب",
+      "prompt": "ليس لديك حساب؟ إنشاء حساب"
+    },
+    "forgotPassword": {
+      "title": "إعادة تعيين كلمة المرور",
+      "link": "هل نسيت كلمة المرور؟",
+      "description": "أدخل بريدك الإلكتروني لتلقي رابط إعادة تعيين كلمة المرور.",
+      "submitButton": "إرسال رابط إعادة التعيين",
+      "backPrompt": "هل تذكرت كلمة المرور؟",
+      "toastTitle": "تحقق من بريدك الإلكتروني",
+      "toastDescription": "إذا كان هناك حساب مرتبط بالبريد الإلكتروني {email}، فقد تم إرسال رابط إعادة تعيين كلمة المرور."
+    },
+    "backToLogin": "العودة إلى تسجيل الدخول",
+    "nameLabel": "الاسم",
+    "namePlaceholder": "أدخل اسمك",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني",
+    "passwordLabel": "كلمة المرور",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "passwordNotice": "",
+    "orWith": "أو باستخدام"
+  },
+  "admin": {
+    "noAccess": "ليس لديك الإذن لعرض هذه الصفحة.",
+    "common": {
+      "edit": "تعديل",
+      "delete": "حذف",
+      "cancel": "إلغاء",
+      "save": "حفظ",
+      "saving": "جار الحفظ...",
+      "create": "إنشاء",
+      "creating": "جار الإنشاء...",
+      "loading": "جار التحميل...",
+      "error": "خطأ",
+      "success": "نجاح",
+      "somethingWentWrong": "حدث خطأ ما."
+    },
+    "sidebar": {
+      "dashboard": "لوحة القيادة",
+      "products": "المنتجات",
+      "orders": "الطلبات",
+      "coupons": "الكوبونات",
+      "users": "المستخدمون",
+      "chat": "المحادثة",
+      "settings": "الإعدادات",
+      "ownerPanel": "لوحة المالك",
+      "analytics": "التحليلات"
+    },
+    "dashboard": {
+      "title": "لوحة القيادة",
+      "stats": {
+        "totalProducts": "إجمالي المنتجات",
+        "totalOrders": "إجمالي الطلبات",
+        "totalCustomers": "إجمالي العملاء",
+        "totalCoupons": "إجمالي الكوبونات"
+      },
+      "recentOrders": {
+        "title": "أحدث الطلبات",
+        "viewAll": "عرض الكل",
+        "customer": "العميل",
+        "status": "الحالة",
+        "total": "الإجمالي",
+        "date": "التاريخ"
+      }
+    },
+    "products": {
+      "title": "المنتجات",
+      "addProductButton": "إضافة منتج",
+      "deleteConfirm": "هل أنت متأكد أنك تريد حذف هذا المنتج؟",
+      "toast": {
+        "deleteSuccessTitle": "تم حذف المنتج",
+        "deleteErrorDescription": "لا يمكن حذف المنتج."
+      },
+      "allProducts": {
+        "title": "كل المنتجات",
+        "description": "قم بإدارة منتجات متجرك من هنا."
+      },
+      "table": {
+        "image": "الصورة",
+        "name": "الاسم",
+        "category": "الفئة",
+        "buyPrice": "سعر الشراء",
+        "price": "سعر البيع",
+        "profit": "الربح",
+        "stock": "المخزون",
+        "actions": "الإجراءات",
+        "outOfStock": "نفد المخزون",
+        "openMenu": "فتح القائمة"
+      },
+      "form": {
+        "editTitle": "تعديل المنتج",
+        "addTitle": "إضافة منتج جديد",
+        "description": "املأ تفاصيل المنتج أدناه. انقر على حفظ عند الانتهاء.",
+        "nameLabel": "الاسم",
+        "descriptionLabel": "الوصف",
+        "buyPriceLabel": "سعر الشراء (للمالك)",
+        "priceLabel": "السعر",
+        "salePriceLabel": "سعر الخصم (اختياري)",
+        "stockLabel": "المخزون",
+        "categoryLabel": "الفئة",
+        "accountType": {
+          "label": "نوع الحساب (إن وجد)",
+          "none": "ليس حساب",
+          "private": "خاص",
+          "shared": "مشترك"
+        },
+        "imageLabel": "صورة المنتج",
+        "uploadImageButton": "رفع صورة",
+        "uploadImageDescription": "انقر لرفع صورة من جهازك.",
+        "aiHintLabel": "تلميح صورة الذكاء الاصطناعي",
+        "generateHintButton": "إنشاء تلميح",
+        "aiHintDescription": "تلميح اختياري لخدمات إنشاء الصور بالذكاء الاصطناعي.",
+        "saveButton": "حفظ المنتج",
+        "toast": {
+          "updateSuccess": "تم تحديث المنتج بنجاح.",
+          "createSuccess": "تم إنشاء المنتج بنجاح.",
+          "aiHintInfoRequiredTitle": "المعلومات مطلوبة",
+          "aiHintInfoRequiredDescription": "يرجى ملء الاسم والوصف والفئة لإنشاء تلميح.",
+          "aiHintSuccessTitle": "تم إنشاء تلميح الذكاء الاصطناعي!",
+          "aiHintSuccessDescription": "تمت إضافة تلميح الذكاء الاصطناعي إلى النموذج.",
+          "aiHintErrorDescription": "فشل في إنشاء تلميح الذكاء الاصطناعي."
+        }
+      }
+    },
+    "orders": {
+      "title": "الطلبات",
+      "cardTitle": "كل الطلبات",
+      "cardDescription": "عرض وإدارة جميع طلبات العملاء.",
+      "table": {
+        "orderId": "رقم الطلب",
+        "customer": "العميل",
+        "status": "الحالة",
+        "items": "العناصر",
+        "date": "التاريخ",
+        "total": "الإجمالي",
+        "actions": "الإجراءات",
+        "noOrders": "لم يتم العثور على طلبات."
+      }
+    },
+    "coupons": {
+      "title": "إدارة الكوبونات",
+      "deleteConfirm": "هل أنت متأكد أنك تريد حذف هذا الكوبون؟",
+      "ai": {
+        "title": "إنشاء بواسطة الذكاء الاصطناعي",
+        "description": "إنشاء كوبون جديد بناءً على مناسبة.",
+        "occasionLabel": "المناسبة",
+        "occasionPlaceholder": "مثال: الجمعة البيضاء",
+        "generateButton": "إنشاء كوبون"
+      },
+      "existing": {
+        "title": "الكوبونات الحالية",
+        "description": "قائمة بجميع كوبونات الخصم النشطة.",
+        "createButton": "إنشاء كوبون"
+      },
+      "manualForm": {
+        "title": "إنشاء كوبون يدوي",
+        "description": "املأ التفاصيل لإنشاء كوبون جديد.",
+        "codeLabel": "كود الكوبون",
+        "codePlaceholder": "مثال: SAVE15",
+        "discountLabel": "الخصم (%)",
+        "usageLimitLabel": "حد الاستخدام",
+        "descriptionLabel": "الوصف",
+        "descriptionPlaceholder": "مثال: خصم 15% على جميع الكتب الإلكترونية",
+        "createButton": "إنشاء الكوبون"
+      },
+      "table": {
+        "code": "الكود",
+        "discount": "الخصم",
+        "usage": "الاستخدام",
+        "description": "الوصف",
+        "actions": "الإجراءات",
+        "loading": "جار تحميل الكوبونات...",
+        "noneFound": "لم يتم العثور على كوبونات."
+      },
+      "toast": {
+        "aiSuccessTitle": "تم إنشاء كوبون بواسطة الذكاء الاصطناعي!",
+        "aiSuccessCode": "الكود:",
+        "aiErrorTitle": "خطأ",
+        "aiErrorDescription": "فشل في إنشاء الكوبون.",
+        "manualSuccessTitle": "تم إنشاء الكوبون!",
+        "manualSuccessCode": "الكود:",
+        "manualErrorTitle": "خطأ",
+        "manualErrorDescription": "فشل في إنشاء الكوبون.",
+        "deleteSuccessTitle": "تم حذف الكوبون"
+      }
+    },
+    "users": {
+      "title": "المستخدمون",
+      "allUsers": {
+        "title": "جميع المستخدمين"
+      },
+      "table": {
+        "user": "المستخدم",
+        "role": "الدور",
+        "userId": "معرف المستخدم"
+      }
+    },
+    "owner": {
+      "title": "لوحة المالك",
+      "accessDenied": {
+        "title": "الدخول مرفوض",
+        "description": "فقط المالك يمكنه الوصول إلى هذه الصفحة."
+      },
+      "manageRoles": {
+        "title": "إدارة أدوار وأذونات المستخدمين",
+        "description": "ترقية أو تخفيض المستخدمين وإدارة الأذونات الخاصة."
+      },
+      "storage": {
+        "title": "إدارة التخزين",
+        "description": "إدارة الملفات المخزنة في تطبيقك.",
+        "itemTitle": "لقطات شاشة الدفع",
+        "itemDescription": "{count} ملفات مخزنة.",
+        "loading": "جار التحميل...",
+        "clearButton": "إفراغ الحاوية",
+        "dialogTitle": "هل أنت متأكد تماماً؟",
+        "dialogDescription": "لا يمكن التراجع عن هذا الإجراء. سيؤدي هذا إلى حذف جميع الملفات الـ {count} بشكل دائم من حاوية لقطات شاشة الدفع.",
+        "dialogCancel": "إلغاء",
+        "dialogConfirm": "متابعة",
+        "toast": {
+          "fetchError": "فشل في جلب بيانات لقطات الشاشة.",
+          "deleteError": "فشل في حذف لقطات الشاشة.",
+          "deleteSuccessTitle": "نجاح",
+          "deleteSuccessDescription": "تم حذف {count} لقطات شاشة بنجاح.",
+          "emptyTitle": "لا يوجد شيء لحذفه",
+          "emptyDescription": "حاوية لقطات الشاشة فارغة بالفعل."
+        }
+      },
+       "auditLog": {
+        "title": "سجل نشاط المسؤول",
+        "description": "مراقبة الإجراءات التي يتخذها المسؤولون في لوحة التحكم.",
+        "table": {
+          "user": "المستخدم",
+          "action": "الإجراء",
+          "details": "التفاصيل",
+          "time": "الوقت",
+          "noLogs": "لا توجد سجلات لعرضها."
+        },
+        "toast": {
+            "fetchError": "فشل في جلب سجلات التدقيق."
+        }
+      },
+      "table": {
+        "user": "المستخدم",
+        "currentRole": "الدور الحالي",
+        "setAsAdmin": "تعيين كمسؤول",
+        "viewAnalytics": "عرض التحليلات",
+        "loading": "جار تحميل المستخدمين..."
+      },
+      "toast": {
+        "forbiddenTitle": "إجراء محظور",
+        "changeOwnerError": "لا يمكن تغيير دور المالك.",
+        "changeSelfError": "لا يمكنك تغيير دورك.",
+        "roleUpdateSuccessTitle": "تم تحديث الدور",
+        "roleUpdateErrorTitle": "خطأ",
+        "roleUpdateErrorDescription": "فشل في تحديث دور المستخدم.",
+        "analyticsUpdateSuccessTitle": "تم تحديث الوصول",
+        "analyticsUpdateErrorDescription": "فشل في تحديث الوصول إلى التحليلات."
+      }
+    },
+    "settings": {
+      "title": "إعدادات الموقع",
+      "homepage": {
+        "title": "إعدادات الصفحة الرئيسية",
+        "description": "إدارة المحتوى المعروض على الصفحة الرئيسية لمتجرك.",
+        "featuredProductsLabel": "المنتجات المميزة",
+        "selectProductsPlaceholder": "اختر منتجات لعرضها",
+        "productsSelected": "{count} منتج(ات) محددة",
+        "searchProductsPlaceholder": "ابحث عن منتجات...",
+        "noProductsFound": "لم يتم العثور على منتجات.",
+        "productCountLabel": "عدد المنتجات المطلوب عرضها",
+        "saveButton": "حفظ الإعدادات"
+      },
+      "toast": {
+        "saveSuccessTitle": "تم حفظ الإعدادات!",
+        "saveSuccessDescription": "تم تحديث إعدادات صفحتك الرئيسية.",
+        "saveErrorDescription": "فشل في حفظ الإعدادات."
+      }
+    },
+    "chat": {
+      "title": "منطق دردشة المساعد الذكي",
+      "cardTitle": "تدفق الدردشة بالذكاء الاصطناعي",
+      "cardDescription": "هذا هو المنطق وراء مساعد الدردشة الذكي المواجه للعملاء. يستخدم Genkit لفهم استفسارات المستخدم والرد عليها.",
+      "intro": "يتم تعريف المساعد الذكي في `src/ai/flows/chat-flow.ts`.",
+      "config": {
+        "title": "تم تكوينه حاليًا لـ:",
+        "item1": "الإجابة على الأسئلة العامة حول المتجر.",
+        "item2": "استخدام أداة (`searchProducts`) للبحث عن معلومات المنتج من الكتالوج.",
+        "item3": "الحفاظ على سجل المحادثة لتقديم ردود سياقية."
+      },
+      "footer": "لتعديل سلوك الذكاء الاصطناعي أو موجه النظام أو الأدوات، يمكنك تعديل ملف `chat-flow.ts`."
+    },
+    "analytics": {
+      "title": "تحليلات المبيعات",
+      "description": "حلل أداء متجرك بمرور الوقت.",
+      "revenueCard": {
+        "title": "إجمالي الإيرادات",
+        "change_one": "{change} مقابل الشهر الماضي",
+        "change_other": "{change}% مقابل الشهر الماضي"
+      },
+      "profitCard": {
+        "title": "إجمالي الربح",
+        "change_one": "{change} مقابل الشهر الماضي",
+        "change_other": "{change}% مقابل الشهر الماضي"
+      },
+      "salesCard": {
+        "title": "إجمالي المبيعات",
+        "change_one": "{change} مقابل الشهر الماضي",
+        "change_other": "{change}% مقابل الشهر الماضي"
+      },
+      "revenueChart": {
+        "title": "الإيرادات - آخر 12 شهرًا",
+        "description": "إجمالي إيراداتك على مدار العام الماضي."
+      },
+      "salesChart": {
+        "title": "المبيعات حسب الفئة",
+        "description": "تفصيل المبيعات حسب فئة المنتج هذا الشهر."
+      }
+    }
+  }
+}
